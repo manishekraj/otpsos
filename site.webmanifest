@@ -1,0 +1,26 @@
+{
+  "name": "OTPSOS Bot",
+  "short_name": "OTPSOS",
+  "description": "Virtual phone numbers for SMS OTP verification and readymade Telegram accounts inside @otpsos_bot.",
+  "start_url": "/otpsos/",
+  "display": "standalone",
+  "background_color": "#0b101b",
+  "theme_color": "#0b101b",
+  "icons": [
+    {
+      "src": "favicon-48x48.png",
+      "sizes": "48x48",
+      "type": "image/png"
+    },
+    {
+      "src": "favicon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "logo.png",
+      "sizes": "256x256",
+      "type": "image/png"
+    }
+  ]
+}
